@@ -1,4 +1,0 @@
-${AnsiColor.BRIGHT_BLUE} ----------------------
-${AnsiColor.BRIGHT_BLUE} ----------------------
-${AnsiColor.BRIGHT_BLUE} ----------------------
-${AnsiColor.BRIGHT_BLUE}:: Order :: Running Spring Boot ${spring-boot-version}
